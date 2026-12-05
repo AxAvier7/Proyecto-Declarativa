@@ -26,6 +26,7 @@ Proyecto-Declarativa/
 ├── tests/
 │   └── Pruebas.hs          Suite de 75 aserciones ejecutable con GHC/runghc
 ├── docs/
+│   ├── informe.md          Informe del proyecto y comparación con un enfoque imperativo
 │   └── pruebas-ghci.md     Sesión real de GHCi con tipos y ejemplos
 └── .gitignore              Excluye .hi, .o, .exe y extras/
 ```
@@ -41,6 +42,7 @@ Archivos locales opcionales que pueden aparecer en una copia de trabajo, pero **
 | `src/Derivar.hs` | `derivar` calcula la derivada y la simplifica; `deriv` es el helper privado sin simplificar. |
 | `src/Arbol.hs` | Define `Arbol a` (`Vacio`/`Nodo`), `insertar`, `contiene` y `elems`. |
 | `tests/Pruebas.hs` | helper `verifica`, siete grupos de pruebas, resumen y `exitFailure` si hay fallos. |
+| `docs/informe.md` | Informe académico: marco teórico, diseño, implementación, pruebas y comparación con un enfoque imperativo. |
 | `docs/pruebas-ghci.md` | Comandos `:load`, `:type` y ejemplos con su salida real. |
 
 ## Funcionalidades
@@ -233,6 +235,7 @@ Ambientes Haskell y Prolog comparten el espíritu declarativo (se describe *qué
 ## Enlaces
 
 - Repositorio: <https://github.com/AxAvier7/Proyecto-Declarativa>
+- Informe del proyecto: [`docs/informe.md`](docs/informe.md)
 - Guion de pruebas en GHCi: [`docs/pruebas-ghci.md`](docs/pruebas-ghci.md)
 - Suite ejecutable: [`tests/Pruebas.hs`](tests/Pruebas.hs)
 
