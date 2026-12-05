@@ -211,7 +211,7 @@ Ambientes Haskell y Prolog comparten el espíritu declarativo (se describe *qué
 |---|---|---|---|
 | Tipos recursivos (ADT) | `Expr` (`src/Expr.hs`), `Arbol` (`src/Arbol.hs`) | `Expr` se define en términos de `Expr`; `Arbol a` contiene dos `Arbol a` | Términos y listas recursivas como `suma(X,Y)` o `[H\|T]` |
 | Pattern matching | `evalCon`, `insertar`, `contiene`, `simplificar` | Cada ecuación selecciona un constructor: `evalCon env (Var x) = lookup x env` | Unificación de la cabeza de cada cláusula con el objetivo |
-| Recursión estructural | `variables`, `deriv`, `elems`, `contarNodos` | Cada llamada recorre subexpresiones o subárboles más pequeños | Predicados recursivos sobre términos, por ejemplo recorrer una lista |
+| Recursividad estructural | `variables`, `deriv`, `elems`, `contarNodos` | Cada llamada recorre subexpresiones o subárboles más pequeños | Predicados recursivos sobre términos, por ejemplo recorrer una lista |
 | Pureza | Todas las funciones de `src/` | Mismo argumento → mismo resultado; sin efectos ni estado mutable | Predicados puros ideales; `assert`, `retract` o cortes rompen la transparencia |
 | `Maybe` para fallos parciales | `eval`, `evalCon` (`Nothing`), `readMaybe` en `Main` | Variable libre, división por cero y entradas no enteras se representan como `Nothing` | Un objetivo que no prueba, `fail/0` o una excepción; no hay un tipo `Maybe` |
 | `Show` / `Eq` / `Ord` | `deriving (Show, Eq)` en `Expr` y `Arbol`; `Ord a =>` en `insertar`/`contiene` | `Eq` permite comparar expresiones en las pruebas; `Ord` guía el BST | Comparación estructural de términos y unificación; sin clases de tipos estáticas |

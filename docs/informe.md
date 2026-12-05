@@ -41,13 +41,13 @@ estado: variables mutables, asignaciones, condicionales y bucles. La programaci�
 
 La diferencia se aprecia al recorrer una estructura recursiva: un programa
 imperativo usa índices o una pila explícita, mientras que uno funcional aplica
-pattern matching y recursión sobre los hijos. `evalCon`, por ejemplo, no recorre
+pattern matching y recursividad sobre los hijos. `evalCon`, por ejemplo, no recorre
 una lista de instrucciones: combina los resultados de las subexpresiones.
 
 | Enfoque imperativo | Enfoque declarativo |
 |---|---|
 | Estado mutable y asignaciones | Valores inmutables y expresiones |
-| Bucles `for`/`while` | Recursión estructural y funciones de orden superior |
+| Bucles `for`/`while` | Recursividad estructural y funciones de orden superior |
 | El orden de los pasos es explícito | El orden lo determina el motor de evaluación |
 | Los efectos laterales son habituales | Los efectos se aíslan o se evitan |
 
@@ -73,7 +73,7 @@ siempre devuelve `Var "x"`, y `eval (Suma (Lit 2) (Lit 3))` siempre devuelve
 `Just 5`. La entrada y la salida se concentran en `app/Main.hs`, dentro del tipo
 `IO`. Esta transparencia permite razonar ecuacionalmente sobre las definiciones.
 
-**Recursión estructural.** Las funciones recorren el tipo algebraico y llaman a
+**Recursividad estructural.** Las funciones recorren el tipo algebraico y llaman a
 sí mismas sobre subexpresiones o subárboles. `evalCon` recurre sobre los hijos de
 cada operador; `deriv` aplica las reglas de derivación de forma estructural;
 `elems` recorre el árbol en orden. No hay bucles explícitos.
@@ -113,7 +113,7 @@ sintáctica y contiene los datos necesarios para reconstruirla. `Lit` y `Var` so
 las hojas; los otros cuatro constructores son nodos binarios. La definición es
 recursiva porque cada operador contiene dos subexpresiones del mismo tipo. Esta
 estructura es la que permite escribir una ecuación por constructor y delegar en
-la recursión el recorrido de los hijos.
+la recursividad el recorrido de los hijos.
 
 `deriving (Show, Eq)` aporta dos capacidades. `Show` facilita la depuración y
 las sesiones de GHCi, aunque la presentación al usuario se hace con `pretty`.
@@ -435,7 +435,7 @@ describiría paso a paso cómo actualizar esas estructuras.
 
 El enfoque funcional describe el resultado de cada constructor. `evalCon` recibe
 un ambiente inmutable y devuelve `Maybe Integer`; no hay asignaciones ni bucles.
-La recursión estructural sustituye al recorrido explícito y `Maybe` sustituye a
+La recursividad estructural sustituye al recorrido explícito y `Maybe` sustituye a
 la excepción. Podría escribirse un evaluador imperativo equivalente con una pila
 explícita y un diccionario mutable, pero razonar sobre él exigiría considerar el
 estado intermedio de la pila y del diccionario.
@@ -446,7 +446,7 @@ estado intermedio de la pila y del diccionario.
 |---|---|---|
 | Representación | ADT `Expr` inmutable | Nodos mutables o estructuras con punteros |
 | Ambiente | Lista inmutable de pares | Diccionario mutable |
-| Recorrido | Recursión estructural | Bucles y pila explícita |
+| Recorrido | Recursividad estructural | Bucles y pila explícita |
 | Fallo | `Maybe Integer` | Excepción o código de error |
 | Control | Pattern matching y HOFs | Condicionales y asignaciones |
 | Efectos | Aislados en `IO` | Presentes en todo el cálculo |
@@ -460,7 +460,7 @@ organiza el conocimiento: el funcional expresa transformaciones puras y permite
 razonar por sustitución; el imperativo hace explícito el estado y el orden de
 los pasos. Para este proyecto, la inmutabilidad y el tipado facilitan las pruebas
 y evitan efectos laterales accidentales; el coste es una mayor dependencia de la
-recursión y de estructuras persistentes.
+recursividad y de estructuras persistentes.
 
 ## 8. Conclusiones, limitaciones y trabajo futuro
 
