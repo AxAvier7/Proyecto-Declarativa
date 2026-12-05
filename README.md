@@ -75,7 +75,7 @@ ghc -Wall -fforce-recomp --make app/Main.hs -isrc -o evaluador.exe
 .\evaluador.exe
 ```
 
-La compilación termina sin errores ni advertencias con `-Wall` y genera los siete módulos (`Arbol`, `Expr`, `Pretty`, `Simplificar`, `Derivar`, `Main`). `evaluador.exe` está ignorado por Git, así que puedes regenerarlo sin ensuciar el repositorio.
+La compilación termina sin errores ni advertencias con `-Wall` y genera los seis módulos (`Arbol`, `Expr`, `Pretty`, `Simplificar`, `Derivar`, `Main`). `evaluador.exe` está ignorado por Git, así que puedes regenerarlo sin ensuciar el repositorio.
 
 > **Importante:** `-isrc` es obligatorio. GHC busca los módulos importados desde el directorio de trabajo, no desde la carpeta del archivo; sin esa opción, compilar `src/Pretty.hs` falla con `Could not find module 'Expr'`.
 
@@ -241,4 +241,4 @@ Ambientes Haskell y Prolog comparten el espíritu declarativo (se describe *qué
 
 ## Autoría
 
-Adrián Xavier ([@AxAvier7](https://github.com/AxAvier7)) — proyecto final de Programación Declarativa, curso 2026.
+Adrián Xavier Brioso Jurado ([@AxAvier7](https://github.com/AxAvier7)) — proyecto final de Programación Declarativa, curso 2026.

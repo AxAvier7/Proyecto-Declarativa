@@ -28,4 +28,9 @@ cabal.project.local~
 .DS_Store
 Thumbs.db
 
+# Configuración local del entorno
+.editorconfig
+.ghci
+hie.yaml
+
 extras/
