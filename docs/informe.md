@@ -1,6 +1,6 @@
-# Evaluador de expresiones y árboles con tipos recursivos en Haskell
+# SymExpr — Evaluador de expresiones y árboles con tipos recursivos en Haskell
 
-**Informe del proyecto final de Programación Declarativa**
+**Informe del proyecto final de Programación Declarativa: SymExpr**
 
 - **Autor:** Adrián Xavier Brioso Jurado ([@AxAvier7](https://github.com/AxAvier7))
 - **Grupo:** C311

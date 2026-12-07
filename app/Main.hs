@@ -144,5 +144,5 @@ bucle = do
 -- | Punto de entrada.
 main :: IO ()
 main = do
-  putStrLn "Evaluador de expresiones"
+  putStrLn "SymExpr - Evaluador de expresiones"
   bucle

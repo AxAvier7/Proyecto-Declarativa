@@ -1,6 +1,6 @@
 # Guion de pruebas en GHCi
 
-Sesión real de GHCi para comprobar las funciones del proyecto sin construir un
+Sesión real de GHCi para comprobar las funciones de SymExpr sin construir un
 ejecutable.
 
 ## Requisitos

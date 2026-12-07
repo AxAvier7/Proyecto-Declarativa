@@ -1,4 +1,4 @@
-# Evaluador de expresiones y árboles con tipos recursivos en Haskell
+# SymExpr — Evaluador de expresiones y árboles con tipos recursivos en Haskell
 
 Proyecto final de **Programación Declarativa**: una pequeña biblioteca de expresiones aritméticas y simbólicas construida sobre el tipo recursivo `Expr`, con un ejecutable de demostración y un árbol binario de búsqueda (`Arbol`). Incluye evaluación con y sin ambiente, impresión legible, simplificación, derivación simbólica y una suite de 75 aserciones. Todo el código está escrito en Haskell puro, sin librerías externas.
 
@@ -13,7 +13,7 @@ Proyecto final de **Programación Declarativa**: una pequeña biblioteca de expr
 ## Estructura del repositorio
 
 ```text
-Proyecto-Declarativa/
+SymExpr/
 ├── README.md               Esta guía
 ├── app/
 │   └── Main.hs             Menú interactivo de demostración
@@ -159,7 +159,7 @@ ghci> take 2 (elems a)
 Al arrancar, el menú se muestra así:
 
 ```text
-Evaluador de expresiones
+SymExpr - Evaluador de expresiones
 
 1. Evaluar
 2. Simplificar
